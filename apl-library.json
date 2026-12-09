@@ -1,20 +1,20 @@
 {
-  "name": "esp_bool_parser",
-  "package": "esp-bool-parser",
-  "version": "1.0.0",
-  "title": "مكتبة esp_bool_parser — مكتبة esp_bool_parser للغة APL للغة APL",
-  "description": "مكتبة esp_bool_parser للغة APL. كلمات عربية للغة APL تلف حزمة esp_bool_parser.",
-  "entry": "esp_bool_parser_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "esp-bool-parser"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "esp_bool_parser"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-esp_bool_parser"
+ "name": "esp_bool_parser",
+ "package": "esp-bool-parser",
+ "version": "1.0.0",
+ "title": "مكتبة esp_bool_parser للغة APL",
+ "description": "مكتبة esp_bool_parser للغة APL. كلمات عربية للغة APL تلف حزمة esp_bool_parser.",
+ "entry": "esp_bool_parser_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "esp-bool-parser"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "esp_bool_parser"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-esp_bool_parser"
 }
