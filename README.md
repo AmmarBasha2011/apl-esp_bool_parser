@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة esp_bool_parser للغة APL
 
 مكتبة esp_bool_parser للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `esp_bool_parser`.
